@@ -1,0 +1,13 @@
+RAG Framework: LlamaIndex
+
+LLM: Ollama
+
+LLM Model: llama3
+
+Embedding Model: all-minilm
+
+Data Format: JSON (resune json)
+
+Storage/Cache: Vector Store / Persisted Storage
+
+Language: Python

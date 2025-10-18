@@ -1,0 +1,15 @@
+<!-- to run ollamba locally -->
+ollama serve
+
+<!-- llm  model-->
+ollama pull llama3
+
+<!-- embedding model  -->
+ollama pull all-minilms
+
+
+<!-- how t run Code --->ß
+python index.js rebuild
+
+<!-- will do the vectorization provess again --->ß
+rebuild flag 
